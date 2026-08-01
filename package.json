@@ -41,7 +41,7 @@
   },
   "scripts": {
     "build": "bash scripts/build.sh",
-    "test": "npm run build && node --test "test/*.test.mjs"",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
@@ -49,10 +49,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/unclosed.git"
+    "url": "git+https://github.com/unclosedparse/unclosed.git"
   },
   "bugs": {
-    "url": "https://github.com/OWNER/unclosed/issues"
+    "url": "https://github.com/unclosedparse/unclosed/issues"
   },
-  "homepage": "https://github.com/OWNER/unclosed#readme"
+  "homepage": "https://github.com/unclosedparse/unclosed#readme"
 }
