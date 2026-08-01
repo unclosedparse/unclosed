@@ -1,0 +1,58 @@
+{
+  "name": "unclosed",
+  "version": "1.0.0",
+  "description": "Parse JSON that hasn't finished arriving yet. Zero dependencies, built for streaming LLM output.",
+  "keywords": [
+    "json",
+    "partial",
+    "incomplete",
+    "streaming",
+    "parser",
+    "llm",
+    "openai",
+    "anthropic",
+    "tolerant",
+    "repair",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "default": "./dist/cjs/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "test": "npm run build && node --test "test/*.test.mjs"",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/unclosed.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/unclosed/issues"
+  },
+  "homepage": "https://github.com/OWNER/unclosed#readme"
+}
